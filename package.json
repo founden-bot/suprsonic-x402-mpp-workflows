@@ -1,0 +1,17 @@
+{
+  "name": "suprsonic-x402-mpp-workflows",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable multi-capability x402 (Base USDC) and Stripe MPP (Tempo USDC.e) AI agent pipelines, live 31-route verifier, keyless MCP configs, and importable n8n chains for Suprsonic.",
+  "scripts": {
+    "verify": "node verify_live_31.mjs",
+    "chain:video": "node chain_video_pipeline.mjs",
+    "chain:web-audit": "node chain_web_audit.mjs"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "viem": "^2.21.0"
+  }
+}
